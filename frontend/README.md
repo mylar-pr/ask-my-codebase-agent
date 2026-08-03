@@ -1,1 +1,1 @@
-React app placeholder — not yet scaffolded.
+React + Vite frontend for Ask My Codebase Agent. See the root README for setup.

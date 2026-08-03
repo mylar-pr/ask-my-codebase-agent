@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f1117;
+  color: #e6e8ec;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px 100px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #9aa1ac;
+  margin-top: 0;
+  font-size: 0.9rem;
+}
+
+.index-form, .ask-form {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a2d36;
+  background: #171922;
+  color: #e6e8ec;
+  font-size: 0.95rem;
+}
+
+input[type="text"]:focus {
+  outline: 2px solid #5b8def;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #5b8def;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+button:disabled {
+  background: #33384a;
+  cursor: not-allowed;
+}
+
+.error-banner {
+  background: #3a1e22;
+  border: 1px solid #7a3540;
+  color: #f0a3ac;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.session-banner {
+  background: #16241c;
+  border: 1px solid #2d5940;
+  color: #a9dcbb;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+}
+
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.bubble {
+  padding: 12px 14px;
+  border-radius: 10px;
+  max-width: 100%;
+  white-space: pre-wrap;
+  line-height: 1.45;
+  font-size: 0.92rem;
+}
+
+.bubble.user {
+  background: #1c2130;
+  align-self: flex-end;
+}
+
+.bubble.assistant {
+  background: #171a22;
+  border: 1px solid #262a36;
+}
+
+.bubble.error {
+  background: #3a1e22;
+  border: 1px solid #7a3540;
+}
+
+.bubble-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7d8492;
+  margin-bottom: 4px;
+}
+
+.bubble.thinking {
+  color: #7d8492;
+  font-style: italic;
+}
+
+.sources {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: #9aa1ac;
+}
+
+.sources summary {
+  cursor: pointer;
+}
+
+.sources ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.sources .score {
+  color: #5b8def;
+}
+
+.sources code {
+  background: #10121a;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
